@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/imusic-487/coco-mademoiselle-copycat-20261213/rank.svg)
 ![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/imusic-487/coco-mademoiselle-copycat-20261213/reward.svg)
 
+[Competition on make.fun](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+
 A short DIY homemade perfume recipe inspired by Coco Mademoiselle's public notes:
 Sicilian orange and bergamot on top, May rose, jasmine and lychee in the heart,
 patchouli, vetiver, vanilla and white musk at the base. The twist is a creamy
